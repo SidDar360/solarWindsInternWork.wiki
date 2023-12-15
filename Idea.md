@@ -16,6 +16,7 @@ a user to interact with a UI and 'search' for logs.
 3. Automated unit tests are required. Automation is done using Github Actions. 
 4. Clean well-formatted code that is maintainable with good comments is an art. Lets work to cultivate that practice. Code is written once and read many times. Emphasize for clarity. Prefer simplicity to cleverness. 
 5. All feature development will be in branches during development. When feature is ready, create a PR and after review approval, merge to master branch. Master branch at all times is the 'shipping' version. 
+6. Read and adhere to https://rufilboss.substack.com/p/mastering-the-art-of-git-commit-messages 
 
 
 ## What is Log Analytics
