@@ -1,6 +1,4 @@
-# Github Learning Wiki
-
-## Here are some of the most common Git commands:
+# Here are some of the most common Git commands:
 
 ## Initializing a Repository
 To initialize a Git repository, use the following command:
